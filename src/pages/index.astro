@@ -1,0 +1,34 @@
+---
+import '../styles/global.css';
+
+const title = "Serviços Especializados em Treinamento, Tradução e Avaliação de Int...";
+const technology = "python";
+const description = "Estamos buscando um profissional ou equipe especializada em Inteligência Artificial para nos auxiliar em três frentes principais. O projeto envolve o treinamento de sistemas de ia, a realização de traduções utilizando ferramentas avançadas de ia e a avaliação da performance e eficácia de soluções de ia existentes. Esperamos um parceiro com profundo conhecimento técnico e experiência comprovada em projetos de IA para garantir resultados de alta qualidade e precisão em todas as etapas.Categoria: TI e ProgramaçãoSubcategoria: Inteligência ArtificialTamanho do projeto: Médio";
+---
+
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main class="container">
+      <span class="badge">{technology} • Astro</span>
+      <h1>{title}</h1>
+      <p class="description">{description}</p>
+      <div class="actions">
+        <button id="demo-btn" type="button">Testar Protótipo</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script>
+      document.getElementById('demo-btn')?.addEventListener('click', () => {
+        const status = document.getElementById('status');
+        if (status) {
+          status.textContent = 'Protótipo Astro ativo e pronto para demonstração!';
+        }
+      });
+    </script>
+  </body>
+</html>
